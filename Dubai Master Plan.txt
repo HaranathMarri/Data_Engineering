@@ -1,0 +1,16 @@
+Dubai Master Plan:
+
+1. Python (real coding, not basics)
+2. SQL (advanced queries, optimization)
+3. PySpark (core transformations + pipelines)
+
+Data Engineering Concepts:
+1. ETL pipelines
+2. Incremental loading
+3. Error handling
+4. Data modeling
+
+Tools:
+1. Azure / AWS (at least one)
+2. Databricks
+3. Airflow (or orchestration)

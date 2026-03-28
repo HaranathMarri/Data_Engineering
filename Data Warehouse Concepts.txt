@@ -1,0 +1,79 @@
+Data Warehouse Concepts:
+- It is a Centralised repository or place where data is stored (DW or DWH or EDW - Enterprise Data Warehouse), Here Data is loaded from different sources and gets stored.
+- It also stores historical and current data 
+- ETL - Extract Transform Load - Transformation happens directly on the ETL tool- Older Approach
+- ELT - Extract Load Transform - It is loaded into DWH as staging tables and then transformation happens- Newer Approach
+- Tools which perform ETL are SSIS - Sql Server Integration System, Informatica etc, Azure Data Factory etc,.
+- ETL/ELT Tools help to move data from source to Data warehouse.
+
+Data Loads 
+1. Full Load - truncate the existing table and load the full data again
+2. Upsert - Update and insert (It uses Primary key as refrence and if PK is present then update happens and if it is not present then insert happens.
+3. Incremental Load - Based on the datetime it only inserts the new records.
+4. Slowly changing dimensions - (It is only used for dimensions table)
+  SCD 1 - Update/Overwrite changes (History not preserved)
+  SCD 2 - Addition of new row (Full history preserved)
+  SCD 3 - Addition of new column (History preserved but limited)
+
+Storage Layout Models
+1. Row Store - Horizontal partitioning of data
+2. Column store - Vertical partitioning of data
+3. Hybrid store - Horizontal + Vertical partitioning of data
+
+Round Robin distributions - It is the efficient way of allocating data into partitions
+
+Hash Distribution is used for large data distribution like a fact table for faster data retrieval and it guarantees that same kind of hash output value lands up in the same partition.
+
+Acid Properties - Atomicity , Consistency, Isolation and Durability.
+Transaction is a any single unit of work. It can either be pass / Fail (Nothing in between)
+
+Atomicity - It ensures that either a transaction is completed or it will rollback.
+Consistency - All transactions contains set of constraints to ensure data is accurate
+Isolation - If two users doing transactions on same data then each transaction is isolated and do not interfere with each other
+Durability - It ensures that any change happened and that change is saved permanently. 
+
+Normalisation = The process of splitting the data in order to Reduce Redundancy + Maintain Integrity
+
+Normalization does not mean randomly splitting tables.
+We split tables based on dependencies between columns, which leads to:
+
+1NF - A table is in 1NF if every column contains atomic (single) values that is single values in a column 
+Check 1 NF - Does any column contain multiple values?
+
+2NF - A table is in 2NF if it is already in 1NF and every non-key column depends on the entire primary key.
+Check 2 NF - Do non-key columns depend on the entire primary key? / Partial Dependency
+
+3NF - A table is in 3NF if it is already in 2NF and non-key columns do not depend on other non-key columns.
+Check 3 NF -Does a non-key column depend on another non-key column? / Transitive dependency
+BCNF -
+
+1NF → One value per cell
+2NF → Full dependency on key
+3NF → No dependency between non-keys
+
+Each level removes a specific type of dependency problem.
+
+Denormalisation - Reverse engineer of 3NF is called as denormalisation
+
+Prime attributes - A column which uniquely identifies a row
+Non prime attributes - A column which doesn't uniquely identifies a row.
+
+Anomalies - an anomaly means a problem or inconsistency that occurs in a database because the table is not properly designed.
+Types:
+
+Insert anomaly
+
+Update anomaly
+
+Delete anomaly
+
+Normalization is done to eliminate redundancy and remove insert, update, and delete anomalies.
+
+Primary Key = the main column chosen to uniquely identify each row.
+Candidate Key = all possible columns that can uniquely identify rows.
+Alternate Key = candidate keys that were NOT chosen as primary key.
+A Composite Key is a primary key made using multiple columns together.
+A Foreign Key is a column that connects two tables.
+A Super Key is any column or combination of columns that uniquely identifies rows.
+
+Candidate key is a subset of super key

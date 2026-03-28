@@ -1,0 +1,2 @@
+Azure Data Factory:
+1. ETL/ELT Tool in cloud

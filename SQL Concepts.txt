@@ -1,0 +1,6 @@
+SQL Concepts:
+
+1. Hosting
+2. Injection
+3. Recursive CTE
+4. Cursors

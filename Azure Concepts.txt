@@ -1,0 +1,239 @@
+Azure Concepts:
+Resource group - A Resource Group is a container that holds related resources in Azure.
+Storage account in Azure is called Azure data lake Storage or ADLS Gen 2.
+DTU - Database Transaction Unit more the DTU more the power 
+database.windows.net is an indication that It belongs to azure
+
+Azure & Database Concepts – Simple Notes (Revision Friendly)
+
+1. IP Address & Port
+
+IP Address = Address of a device (like home address)
+Port = Specific service inside device (like room number)
+
+👉 Example:
+`192.168.1.1:80`
+
+* IP → device
+* Port 80 → web service
+
+---
+
+## 🔹 2. Region, Zone, Data Center
+
+* **Region** = Location (e.g., India, US)
+* **Zone** = Isolated area inside region
+* **Data Center** = Physical building with servers
+
+👉 Hierarchy:
+Region → Zone → Data Center
+
+---
+
+## 🔹 3. Fault Tolerance
+
+* **Fault tolerance** = system works even if something fails
+
+### Types:
+
+* Single Zone → ❌ risky
+* Multi-Zone → ✅ best balance
+* Multi-Region → 🚀 safest (costly)
+
+👉 Best practical: **Multi-Zone**
+
+---
+
+## 🔹 4. Scaling
+
+### Vertical Scaling
+
+* Increase power of one server (CPU, RAM)
+* Limited
+
+### Horizontal Scaling
+
+* Add more servers
+* Unlimited + fault tolerant
+
+👉 Memory Trick:
+
+* Vertical = Up
+* Horizontal = Side
+
+---
+
+## 🔹 5. Azure Storage Types
+
+### Blob Storage
+
+* Stores files (images, videos, PDFs)
+* Each file = **Blob**
+
+Types:
+
+* Block Blob → files
+* Append Blob → logs
+* Page Blob → disks
+
+---
+
+### File Storage
+
+* Shared folder (like network drive)
+* Used by teams/apps
+
+---
+
+### Data Lake
+
+* Stores huge data for analytics
+* Structured + unstructured
+* Used with Spark, Databricks
+
+---
+
+## 🔹 6. Hierarchical Namespace (HNS)
+
+* Adds **folder structure** to storage
+* Used in Data Lake (ADLS Gen2)
+
+👉 Important:
+HNS ≠ Database
+
+---
+
+## 🔹 7. Cosmos DB vs Storage Account
+
+| Feature | Cosmos DB | Storage |
+| ------- | --------- | ------- |
+| Type    | Database  | Storage |
+| Data    | JSON      | Files   |
+| Query   | Yes       | No      |
+
+👉 Use:
+
+* Cosmos DB → app data
+* Storage → images/videos
+
+---
+
+## 🔹 8. SQL vs NoSQL
+
+### SQL
+
+* Tables (rows/columns)
+* Fixed schema
+* Example: MySQL
+
+### NoSQL
+
+* Flexible data (JSON, key-value)
+* Scalable
+
+---
+
+## 🔹 9. MongoDB
+
+* Type of NoSQL database
+* Stores JSON-like documents
+
+👉 NoSQL = category
+👉 MongoDB = tool
+
+---
+
+## 🔹 10. Types of Databases
+
+* SQL → structured data
+* NoSQL → flexible apps
+* Key-Value → fast lookup
+* Document → JSON data
+* Column → analytics
+* Graph → relationships
+* Time-Series → time-based data
+* Data Warehouse → reporting
+
+---
+
+## 🔹 11. JSON vs Key-Value
+
+### Key-Value
+
+* Simple: key → value
+* Example:
+  user123 → logged_in
+
+### JSON
+
+* Multiple key-value pairs
+* Structured + nested
+
+👉 JSON = collection of key-value pairs
+
+---
+
+## 🔹 12. NoSQL vs Document vs Key-Value
+
+* NoSQL = category
+* Document DB = JSON storage
+* Key-Value DB = simple pairs
+
+---
+
+## 🔹 13. Cosmos DB APIs
+
+* NoSQL API → new apps
+* MongoDB API → existing MongoDB apps
+
+---
+
+## 🔹 14. SQL Database vs Managed Instance vs VM
+
+### SQL Database
+
+* Fully managed
+* Less control
+
+### Managed Instance
+
+* More features
+* Still managed
+
+### SQL VM
+
+* Full control
+* You manage everything
+
+---
+
+## 🔹 15. Elastic Pool
+
+* Multiple databases share resources
+* Saves cost
+
+👉 Like sharing one resource pool
+
+---
+
+## 🔹 Final Summary (Very Important)
+
+* Blob = file storage
+* File = shared folder
+* Data Lake = big analytics storage
+* Cosmos DB = NoSQL database
+* SQL = structured data
+* NoSQL = flexible data
+* Vertical scaling = bigger server
+* Horizontal scaling = more servers
+* Multi-Zone = best balance
+
+---
+
+## 🔥 One-Line Memory Trick
+
+👉 “Storage stores files, databases store data, scaling handles growth, and zones handle failures.”
+
+---
+
+**Use this note for revision — read once every few days and you’ll retain everything clearly.**
